@@ -1,0 +1,25 @@
+INFERENCE_ID,REQUEST_TS,MODEL_NAME,MODEL_VERSION,USE_CASE,CLIENT_REGION,INPUT_TOKENS,OUTPUT_TOKENS,LATENCY_MS,GPU_TYPE,STATUS,COST_USD,USER_FEEDBACK
+INF-1001,2026-12-01 09:00:00,nn-chat,v3.2,Customer support chatbot,ap-south-1,120,40,420,A100,SUCCESS,0.000320,UP
+INF-1002,2026-12-01 09:17:00,nn-vision,v1.4,Medical image triage,us-east-1,257,129,1203,H100,SUCCESS,0.002316,
+INF-1003,2026-12-01 09:34:00,nn-fraud,v2.0,Card fraud scoring,eu-west-1,394,218,141,T4,SUCCESS,0.000245,
+INF-1004,2026-12-01 09:51:00,nn-translate,v1.1,Document translation,ap-south-1,531,307,769,L4,SUCCESS,0.000838,
+INF-1005,2026-12-01 10:08:00,nn-chat,v3.2,Customer support chatbot,us-east-1,668,396,632,A100,SUCCESS,0.002128,DOWN
+INF-1006,2026-12-01 10:25:00,nn-vision,v1.4,Medical image triage,eu-west-1,805,0,30000,H100,TIMEOUT,0.004830,
+INF-1007,2026-12-01 10:42:00,nn-fraud,v2.0,Card fraud scoring,ap-south-1,942,574,353,T4,SUCCESS,0.000606,
+INF-1008,2026-12-01 10:59:00,nn-translate,v1.1,Document translation,us-east-1,179,63,981,L4,SUCCESS,0.000242,
+INF-1009,2026-12-01 11:16:00,nn-chat,v3.2,Customer support chatbot,eu-west-1,316,0,444,A100,ERROR,0.000632,
+INF-1010,2026-12-01 11:33:00,nn-vision,v1.4,Medical image triage,ap-south-1,453,241,1227,H100,SUCCESS,0.004164,
+INF-1011,2026-12-01 11:50:00,nn-fraud,v2.0,Card fraud scoring,us-east-1,590,0,165,T4,BLOCKED_BY_GUARDRAIL,0.000236,
+INF-1012,2026-12-01 12:07:00,nn-translate,v1.1,Document translation,eu-west-1,727,419,793,L4,SUCCESS,0.001146,
+INF-1013,2026-12-01 12:24:00,nn-chat,v3.2,Customer support chatbot,ap-south-1,864,508,656,A100,SUCCESS,0.002744,UP
+INF-1014,2026-12-01 12:41:00,nn-vision,v1.4,Medical image triage,us-east-1,1001,597,1439,H100,SUCCESS,0.009588,
+INF-1015,2026-12-01 12:58:00,nn-fraud,v2.0,Card fraud scoring,eu-west-1,238,86,377,T4,SUCCESS,0.000130,
+INF-1016,2026-12-01 13:15:00,nn-translate,v1.1,Document translation,ap-south-1,375,175,1005,L4,SUCCESS,0.000550,
+INF-1017,2026-12-01 13:32:00,nn-chat,v3.2,Customer support chatbot,us-east-1,512,264,468,A100,SUCCESS,0.001552,DOWN
+INF-1018,2026-12-01 13:49:00,nn-vision,v1.4,Medical image triage,eu-west-1,649,0,30000,H100,TIMEOUT,0.003894,
+INF-1019,2026-12-01 14:06:00,nn-fraud,v2.0,Card fraud scoring,ap-south-1,786,442,189,T4,SUCCESS,0.000491,
+INF-1020,2026-12-01 14:23:00,nn-translate,v1.1,Document translation,us-east-1,923,531,817,L4,SUCCESS,0.001454,
+INF-1021,2026-12-01 14:40:00,nn-chat,v3.2,Customer support chatbot,eu-west-1,160,0,680,A100,ERROR,0.000320,
+INF-1022,2026-12-01 14:57:00,nn-vision,v1.4,Medical image triage,ap-south-1,297,109,1463,H100,SUCCESS,0.002436,
+INF-1023,2026-12-01 15:14:00,nn-fraud,v2.0,Card fraud scoring,us-east-1,434,0,401,T4,BLOCKED_BY_GUARDRAIL,0.000174,
+INF-1024,2026-12-01 15:31:00,nn-translate,v1.1,Document translation,eu-west-1,571,287,629,L4,SUCCESS,0.000858,
